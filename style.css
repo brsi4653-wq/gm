@@ -35,11 +35,14 @@ img { display: block; max-width: 100%; height: auto; }
 @keyframes blink { 50% { opacity: .15; } }
 
 /* hero: the city is the whole first screen */
-.hero { position: relative; height: 100vh; height: 100svh; min-height: 560px; display: grid; place-items: center; overflow: hidden;
+/* the hero is a long scroll; the stage stays pinned while the g slams and the city breaks apart */
+.hero { position: relative; height: 360vh; }
+.stage { position: sticky; top: 0; height: 100vh; height: 100svh; min-height: 520px; display: grid; place-items: center; overflow: hidden;
   background-image: radial-gradient(var(--hair) 1.2px, transparent 1.3px); background-size: 24px 24px; background-position: center; }
-.hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 55%, rgba(255,255,255,0) 0%, rgba(255,255,255,0) 35%, #fff 78%); pointer-events: none; }
+.stage::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 55%, rgba(255,255,255,0) 0%, rgba(255,255,255,0) 35%, #fff 78%); pointer-events: none; }
 .hero-art { position: relative; width: min(1100px, 92vw, calc((100svh - 150px) * 929 / 720)); aspect-ratio: 929 / 720; margin-top: 40px; }
-.hero-art svg { width: 100%; height: auto; display: block; overflow: visible; transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.hero-art svg { width: 100%; height: auto; display: block; overflow: visible; }
+.fx { opacity: 0; }
 .scroll { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); display: inline-flex; gap: 10px; align-items: center; padding: 10px 4px; }
 .scroll span { display: inline-block; animation: nudge 1.8s ease-in-out infinite; }
 @keyframes nudge { 50% { transform: translateY(4px); } }
@@ -84,7 +87,7 @@ a.row:hover .go { transform: translateX(8px); }
 @media (max-width: 760px) {
   .wrap { padding: 0 20px; }
   .brand img { height: 22px; }
-  .hero { height: auto; min-height: 0; padding: 110px 0 80px; }
+  .hero { height: 300vh; }
   .hero-art { width: 100%; margin-top: 0; }
   .directory { padding: 72px 0 88px; }
   .row { grid-template-columns: 40px 1fr auto; gap: 8px 14px; padding: 26px 8px; }
@@ -96,5 +99,7 @@ a.row:hover .go { transform: translateX(8px); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .hero { height: auto; }
+  .stage { position: relative; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
