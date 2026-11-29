@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Global Mayhem</title>
+<meta name="description" content="Global Mayhem">
+<meta name="theme-color" content="#1F1FF5">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Global Mayhem">
+<meta property="og:url" content="https://globalmayhem.org/">
+<meta property="og:type" content="website">
+<link rel="preload" href="/fonts/InterTight-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/IBMPlexMono-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="Global Mayhem home"><img src="/assets/wordmark.svg" alt="global mayhem" width="776" height="150"></a>
+    <div class="clock mono" aria-hidden="true"><span class="dot"></span>UTC <span id="utc">00:00:00</span></div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-art" id="hero-art" role="img" aria-label="An isometric line drawing of a small city with a giant blue lowercase g standing in the middle">
+      <noscript><img src="/assets/hero-city.svg" alt=""></noscript>
+    </div>
+    <a class="scroll mono" href="#directory">Directory <span aria-hidden="true">&darr;</span></a>
+  </section>
+
+  <section class="directory" id="directory">
+    <div class="wrap">
+      <div class="dir-head mono"><span>Directory</span></div>
+      <ul class="rows">
+        <li>
+          <div class="row soon">
+            <span class="no mono">01</span>
+            <span class="name">Project 01</span>
+            <span class="meta mono">In the workshop</span>
+            <span class="go mono">Soon</span>
+          </div>
+        </li>
+        <li>
+          <a class="row" href="mailto:contact@globalmayhem.org">
+            <span class="no mono">02</span>
+            <span class="name">Contact</span>
+            <span class="meta mono">contact@globalmayhem.org</span>
+            <span class="go" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="/assets/wordmark-white.svg" alt="global mayhem" class="foot-mark" width="776" height="150">
+    <div class="foot-row mono"><span>&copy; <span id="yr">2026</span> Global Mayhem</span><span>globalmayhem.org</span></div>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
